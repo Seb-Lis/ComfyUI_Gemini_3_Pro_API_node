@@ -1,0 +1,2 @@
+# ComfyUI_Gemini_3_Pro_API_node
+Gemini_3_Pro_API_node for ComfyUI
